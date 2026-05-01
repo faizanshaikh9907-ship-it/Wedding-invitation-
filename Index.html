@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Marriage Ceremony — Rafiya & Shahid</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet"/>
+
+<style>
+:root{
+  --white:#ffffff;
+  --off-white:#fdfaf7;
+  --brown:#6b3f2a;
+  --brown-dark:#4a2a1a;
+  --slate:#5a6475;
+  --border:rgba(107,63,42,0.1);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--white); font-family:'Jost',sans-serif; color:#333; overflow-x:hidden; text-align:center;}
+
+/* NAVBAR */
+nav{position:sticky; top:0; z-index:100; background:rgba(255,255,255,0.95); border-bottom:1px solid var(--border); padding:0.8rem;}
+.nav-title{font-family:'Great Vibes',cursive; font-size:1.6rem; color:var(--brown); display:flex; justify-content:center; align-items:center; gap:10px;}
+
+/* HERO SECTION */
+#hero{padding:3rem 1rem; background:var(--off-white); border-bottom:1px solid var(--border);}
+.bismillah{font-family:'Great Vibes',cursive; font-size:3.5rem; color:var(--brown);}
+.couple-names{font-family:'Great Vibes',cursive; font-size:3.5rem; color:var(--brown-dark); margin:1rem 0;}
+.date-label{font-size:0.8rem; letter-spacing:2px; color:var(--slate); text-transform:uppercase;}
+
+/* CARD STYLES (From your Screenshots) */
+.card-container{padding:1.5rem 1rem;}
+.name-card{
+  max-width:400px; margin:0 auto; background:white; border-radius:15px; 
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05); overflow:hidden; border:1px solid #f0f0f0;
+}
+.image-placeholder{
+  width:100%; height:450px; background:#f9f9f9; display:flex; align-items:center; justify-content:center; color:#ccc;
+}
+.card-info{padding:1.5rem; text-align:center;}
+.card-name{font-family:'Great Vibes',cursive; font-size:2.2rem; color:var(--brown-dark);}
+.card-sub{font-size:0.9rem; color:var(--slate); margin-top:5px;}
+
+/* COUNTDOWN */
+.countdown-wrap{padding:2rem 1rem; display:flex; justify-content:center; gap:1.5rem;}
+.cd-num{font-family:'Cormorant Garamond',serif; font-size:2.5rem; font-style:italic; color:var(--brown); display:block;}
+.cd-label{font-size:0.6rem; letter-spacing:1px; text-transform:uppercase; color:#999;}
+
+/* EVENT SECTIONS */
+.section-title{font-family:'Cormorant Garamond',serif; font-size:2.8rem; margin:1.5rem 0 0.5rem; color:var(--brown);}
+.verse{font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1rem; color:var(--slate); max-width:320px; margin:0 auto 1.5rem; line-height:1.6;}
+
+/* ARCH IMAGE STYLE */
+.arch-card{
+  max-width:380px; margin:0 auto; overflow:hidden; 
+  border-radius: 50% 50% 0 0 / 40% 40% 0 0; border:1px solid #eee;
+}
+
+/* VENUE INFO BOX */
+.venue-box{
+  max-width:400px; margin:1rem auto; background:white; border-radius:12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.04); padding:1.5rem; text-align:left; border:1px solid #f8f8f8;
+}
+.v-label{font-size:0.7rem; letter-spacing:1px; color:#aaa; text-transform:uppercase; margin-bottom:4px;}
+.v-val{font-size:1rem; font-weight:500; margin-bottom:1rem; color:#222;}
+
+/* FOOTER */
+footer{padding:3rem 1rem; background:var(--off-white); border-top:1px solid var(--border);}
+</style>
+</head>
+<body>
+
+<nav><div class="nav-title">♡ Marriage Ceremony ♡</div></nav>
+
+<section id="hero">
+  <div class="bismillah">Bismillah</div>
+  <p style="font-family:'Cormorant Garamond'; font-style:italic;">In the name of Allah, the most beneficent and merciful.</p>
+  <div class="couple-names">Rafiya & Shahid</div>
+  <div class="date-label">Monday, 11 May 2026</div>
+</section>
+
+<div class="card-container">
+  <div class="name-card">
+    <div class="image-placeholder">Bride Photo Placeholder</div>
+    <div class="card-info">
+      <div class="card-name">Dr. Shaikh Rafiya Taskeen</div>
+      <div class="card-sub">B.D.S</div>
+      <div class="card-sub"><strong>D/O:</strong> Shaikh Rafique</div>
+    </div>
+  </div>
+</div>
+
+<div class="countdown-wrap">
+  <div><span class="cd-num" id="days">00</span><label class="cd-label">Days</label></div>
+  <div><span class="cd-num" id="hours">00</span><label class="cd-label">Hours</label></div>
+  <div><span class="cd-num" id="mins">00</span><label class="cd-label">Mins</label></div>
+  <div><span class="cd-num" id="secs">00</span><label class="cd-label">Secs</label></div>
+</div>
+
+<h2 class="section-title">Nikah</h2>
+<p class="verse">"And He placed between you affection and mercy." <br>— Surah Ar-Rum 30:21</p>
+
+<div class="arch-card">
+  <div class="image-placeholder" style="height:300px;">Mosque Photo</div>
+</div>
+
+<div class="venue-box">
+    <div class="v-label">VENUE</div>
+    <div class="v-val">Jama Masjid, Aurangabad</div>
+    <div class="v-label">DATE & TIME</div>
+    <div class="v-val">11 May, After Asr</div>
+    <p class="card-sub">In shaa Allah, Nikah will take place at the historic Jama Masjid, Aurangabad.</p>
+</div>
+
+<h2 class="section-title">Walima</h2>
+<p class="verse">"O Believers, Eat from the good things We have provided for you." <br>— Surah Al-Baqarah 2:172</p>
+
+<div class="venue-box">
+    <div class="v-label">VENUE</div>
+    <div class="v-val">Haji Ali Function Hall, Aurangabad</div>
+    <div class="v-label">DATE & TIME</div>
+    <div class="v-val">12 May, After Magrib</div>
+</div>
+
+<h2 class="section-title">Location</h2>
+<div class="name-card" style="max-width: 400px; margin-bottom: 2rem;">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15008.571408018617!2d75.31885545!3d19.87611865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdb983d06282903%3A0xc31913176602384a!2sJama%20Masjid!5e0!3m2!1sen!2sin!4v1700000000000" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</div>
+
+<footer>
+  <p class="date-label" style="margin-bottom:1rem;">With Compliments From:</p>
+  <p style="font-family:'Cormorant Garamond'; font-size:1.2rem;">Syed Qadeeruddin Chishty & Family</p>
+</footer>
+
+<script>
+  // Set the date we're counting down to
+  const countDownDate = new Date("May 11, 2026 16:30:00").getTime();
+
+  const x = setInterval(function() {
+    const now = new Date().getTime();
+    const distance = countDownDate - now;
+
+    document.getElementById("days").innerHTML = Math.floor(distance / (1000 * 60 * 60 * 24));
+    document.getElementById("hours").innerHTML = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    document.getElementById("mins").innerHTML = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    document.getElementById("secs").innerHTML = Math.floor((distance % (1000 * 60)) / 1000);
+
+    if (distance < 0) {
+      clearInterval(x);
+      document.querySelector(".countdown-wrap").innerHTML = "The Event has Started!";
+    }
+  }, 1000);
+</script>
+
+</body>
+  </html>
+  
